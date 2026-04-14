@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'site_title' => 'Building Cost Calculator — East Coast',
+    'site_description' => 'Calculate house building cost estimates in East Coast Malaysia — Kelantan, Terengganu, Pahang',
+    'home' => 'Home',
+    'estimate' => 'Estimate',
+    'contractors' => 'Contractors',
+    'admin' => 'Admin',
+    'login' => 'Login',
+    'logout' => 'Logout',
+    'back' => 'Back',
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'delete' => 'Delete',
+    'edit' => 'Edit',
+    'create' => 'Create',
+    'search' => 'Search',
+    'loading' => 'Loading...',
+    'no_results' => 'No results found.',
+    'success' => 'Success!',
+    'error' => 'Error!',
+    'language' => 'Language',
+    'bm' => 'BM',
+    'en' => 'EN',
+];

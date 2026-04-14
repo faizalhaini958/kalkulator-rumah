@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'site_title' => 'Kalkulator Kos Pembinaan — Pantai Timur',
+    'site_description' => 'Kira anggaran kos bina rumah di Pantai Timur Malaysia — Kelantan, Terengganu, Pahang',
+    'home' => 'Utama',
+    'estimate' => 'Anggaran',
+    'contractors' => 'Kontraktor',
+    'admin' => 'Admin',
+    'login' => 'Log Masuk',
+    'logout' => 'Log Keluar',
+    'back' => 'Kembali',
+    'save' => 'Simpan',
+    'cancel' => 'Batal',
+    'delete' => 'Padam',
+    'edit' => 'Sunting',
+    'create' => 'Cipta',
+    'search' => 'Cari',
+    'loading' => 'Memuatkan...',
+    'no_results' => 'Tiada keputusan dijumpai.',
+    'success' => 'Berjaya!',
+    'error' => 'Ralat!',
+    'language' => 'Bahasa',
+    'bm' => 'BM',
+    'en' => 'EN',
+];
